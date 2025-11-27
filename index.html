@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Header -->
+    <header>
+        <h1>Course Explorer</h1>
+    </header>
+
+    <!-- Section for file loading -->
+    <section id="load-section">
+        <h2>Load Courses (JSON)</h2>
+        <div class="file-input-container">
+            <!-- File input restricted to .json files -->
+            <input type="file" id="file-input" accept=".json">
+        </div>
+        <!-- Error message container, hidden by default -->
+        <div id="error-message" class="error hidden"></div>
+    </section>
+
+    <!-- Section for filtering and sorting controls -->
+    <section id="filter-sort-section">
+        <h2>Sort and Filter</h2>
+        <div class="controls-container">
+            <!-- Department Filter Dropdown -->
+            <div class="control-group">
+                <label for="department-filter">Department:</label>
+                <select id="department-filter">
+                    <option value="all">All</option>
+                </select>
+            </div>
+            
+            <!-- Level Filter Dropdown -->
+            <div class="control-group">
+                <label for="level-filter">Level:</label>
+                <select id="level-filter">
+                    <option value="all">All</option>
+                </select>
+            </div>
+
+            <!-- Credits Filter Dropdown -->
+            <div class="control-group">
+                <label for="credits-filter">Credits:</label>
+                <select id="credits-filter">
+                    <option value="all">All</option>
+                </select>
+            </div>
+
+            <!-- Instructor Filter Dropdown -->
+            <div class="control-group">
+                <label for="instructor-filter">Instructor:</label>
+                <select id="instructor-filter">
+                    <option value="all">All</option>
+                </select>
+            </div>
+
+            <!-- Sorting Options -->
+            <div class="control-group">
+                <label for="sort-select">Sort By:</label>
+                <select id="sort-select">
+                    <option value="none">None</option>
+                    <option value="title">Title</option>
+                    <option value="id">ID</option>
+                    <option value="date">Date</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Area: Course List and Details View -->
+    <main class="content-area">
+        <!-- List of courses -->
+        <div id="course-list" class="course-list">
+            <!-- Items will be injected here by JavaScript -->
+            <div class="placeholder-text">Load a file to see courses.</div>
+        </div>
+        
+        <!-- Detailed view of a selected course -->
+        <div id="course-details" class="course-details">
+            <!-- Details will be injected here by JavaScript -->
+            <div class="placeholder-text">Select a course to view details.</div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

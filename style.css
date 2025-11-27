@@ -1,0 +1,158 @@
+/* Global Reset and Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Base body styles for typography and layout */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+/* General Section Styles */
+section {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+}
+
+/* Container for Filter/Sort Controls */
+.controls-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+/* Individual Control Group (Label + Input) */
+.control-group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+select {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Main Content Area Layout (2 Columns) */
+.content-area {
+    display: grid;
+    grid-template-columns: 300px 1fr; /* Fixed width list, flexible details */
+    gap: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+/* Scrollable Course List */
+.course-list {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    max-height: 600px;
+    overflow-y: auto;
+    background-color: #fff;
+}
+
+/* Individual Course Item in List */
+.course-item {
+    padding: 10px 15px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.course-item:last-child {
+    border-bottom: none;
+}
+
+.course-item:hover {
+    background-color: #f0f0f0;
+}
+
+/* Selected State for Course Item */
+.course-item.selected {
+    background-color: #e0e0e0;
+    font-weight: bold;
+    border-left: 4px solid #333;
+}
+
+/* Detailed View Container */
+.course-details {
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.detail-header {
+    margin-bottom: 15px;
+}
+
+.detail-id {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.detail-row {
+    margin-bottom: 8px;
+}
+
+.detail-label {
+    font-weight: bold;
+}
+
+.detail-description {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+/* Utility Classes */
+.hidden {
+    display: none;
+}
+
+/* Error Message Styles */
+.error {
+    color: #d32f2f;
+    background-color: #ffebee;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 10px;
+    border: 1px solid #ffcdd2;
+}
+
+.placeholder-text {
+    padding: 20px;
+    color: #666;
+    font-style: italic;
+    text-align: center;
+}
